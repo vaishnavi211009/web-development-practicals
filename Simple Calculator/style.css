@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55, #6a3093);
+    padding: 20px;
+}
+
+.calculator {
+    width: 380px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(15px);
+    color: white;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.header p {
+    color: #d6d6e7;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.display {
+    background: #101827;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: right;
+    margin-bottom: 25px;
+    border: 1px solid #596579;
+}
+
+.display span {
+    font-size: 11px;
+    color: #8c9bb5;
+    letter-spacing: 2px;
+}
+
+.display h2 {
+    font-size: 35px;
+    margin-top: 8px;
+    color: #00e5ff;
+    overflow-wrap: anywhere;
+}
+
+.input-area {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ffffff;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    box-shadow: 0 0 8px #00e5ff;
+}
+
+h3 {
+    margin: 8px 0 15px;
+    font-size: 16px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 14px 8px;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.2);
+}
+
+.add {
+    background: #00a878;
+}
+
+.sub {
+    background: #e05d44;
+}
+
+.mul {
+    background: #7656d6;
+}
+
+.div {
+    background: #0077b6;
+}
+
+.clear {
+    width: 100%;
+    margin-top: 15px;
+    background: #263445;
+    border: 1px solid #ffffff;
+}
+
+.footer {
+    font-size: 11px;
+    color: #d6d6e7;
+    margin-top: 22px;
+}
+
+@media (max-width: 420px) {
+    .calculator {
+        width: 100%;
+        padding: 22px;
+    }
+}

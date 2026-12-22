@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+
+        <div class="header">
+            <h1>Smart Calculator</h1>
+            <p>Calculate Your Numbers Easily</p>
+        </div>
+
+        <div class="display">
+            <span>YOUR RESULT</span>
+            <h2 id="result">0</h2>
+        </div>
+
+        <div class="input-area">
+            <label>First Number</label>
+            <input type="number" id="num1" placeholder="Enter first number">
+
+            <label>Second Number</label>
+            <input type="number" id="num2" placeholder="Enter second number">
+        </div>
+
+        <h3>Select Operation</h3>
+
+        <div class="buttons">
+            <button class="add" onclick="calculate('+')">
+                + Addition
+            </button>
+
+            <button class="sub" onclick="calculate('-')">
+                − Subtraction
+            </button>
+
+            <button class="mul" onclick="calculate('*')">
+                × Multiplication
+            </button>
+
+            <button class="div" onclick="calculate('/')">
+                ÷ Division
+            </button>
+        </div>
+
+        <button class="clear" onclick="clearCalculator()">
+            Clear All
+        </button>
+
+        <p class="footer">Designed with ❤️ using JavaScript</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

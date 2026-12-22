@@ -1,0 +1,76 @@
+
+/* Body Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background-color: navy;
+    color: white;
+    padding: 25px;
+    font-family: Georgia, serif;
+}
+
+/* Navigation Styling */
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+/* Navigation Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background-color: orange;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border: 2px solid navy;
+    border-radius: 10px;
+}
+
+/* Heading Styling */
+h2 {
+    color: navy;
+}
+
+/* Course Container */
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Course Boxes */
+.course {
+    background-color: lightyellow;
+    border: 2px solid navy;
+    padding: 20px;
+    width: 180px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* Footer Styling */
+footer {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+}
